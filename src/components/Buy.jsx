@@ -2,13 +2,14 @@ import { useRef, useState } from 'react'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { useGSAP } from '@gsap/react'
+import { asset } from '../asset.js'
 
 gsap.registerPlugin(ScrollTrigger, useGSAP)
 
 const IMAGES = [
-    { src: '/media/shirt-front.jpg', alt: 'BLANK 001 white tee, front' },
-    { src: '/media/shirt-back.jpg', alt: 'BLANK 001 white tee, back' },
-    { src: '/media/shirt-detail.jpg', alt: 'Close-up of the ribbed neckline and cotton jersey' },
+    { src: asset('/media/shirt-front.jpg'), alt: 'BLANK 001 white tee, front' },
+    { src: asset('/media/shirt-back.jpg'), alt: 'BLANK 001 white tee, back' },
+    { src: asset('/media/shirt-detail.jpg'), alt: 'Close-up of the ribbed neckline and cotton jersey' },
 ]
 
 const SIZES = [

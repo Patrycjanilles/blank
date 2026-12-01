@@ -122,7 +122,7 @@ export default function About() {
                 <div className="relative">
                     <div data-portrait className="absolute bottom-full left-[33%] mb-8 w-[8.5rem] md:w-[11rem]">
                         <PortraitGL
-                            src="/media/about-portrait.jpg"
+                            src={`${import.meta.env.BASE_URL}media/about-portrait.jpg`}
                             alt="Model wearing the BLANK 001 white tee"
                             className="aspect-[2269/2157]"
                         />

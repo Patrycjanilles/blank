@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react'
+import { asset } from '../asset.js'
 import useInView from '../hooks/useInView.js'
 
 export default function VideoHero() {
@@ -26,7 +27,7 @@ export default function VideoHero() {
             <video
                 ref={video}
                 className="h-full w-full object-cover"
-                src="/media/film1.mp4"
+                src={asset('/media/film1.mp4')}
                 autoPlay
                 muted
                 loop

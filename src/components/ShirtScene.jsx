@@ -6,9 +6,10 @@ import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { SplitText } from 'gsap/SplitText'
 import { useGSAP } from '@gsap/react'
+import { asset } from '../asset.js'
 gsap.registerPlugin(ScrollTrigger, SplitText, useGSAP)
 
-const MODEL_URL = '/models/scene.gltf'
+const MODEL_URL = asset('/models/scene.gltf')
 const TARGET_HEIGHT = 2.4
 
 // Wersja modelu przerobiona na materiał tkaniny (matowy, z delikatnym "sheen").

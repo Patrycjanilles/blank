@@ -53,7 +53,7 @@ export default function Header() {
             className="fixed top-0 left-0 z-50 flex w-full items-center justify-between px-6 py-6 transition-colors duration-500"
         >
             <a href="#" onClick={scrollToHash} aria-label="BLANK — back to top">
-                <img className="h-10 w-auto md:h-12" src="/media/logo-blank.png" alt="BLANK" />
+                <img className="h-10 w-auto md:h-12" src={`${import.meta.env.BASE_URL}media/logo-blank.png`} alt="BLANK" />
             </a>
 
             <nav className="mr-[50px] flex items-center gap-6 text-black/90 md:gap-8">
