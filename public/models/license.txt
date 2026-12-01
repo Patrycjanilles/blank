@@ -1,0 +1,11 @@
+Model Information:
+* title:	GLAC_Female_T_Shirt
+* source:	https://sketchfab.com/3d-models/glac-female-t-shirt-c54f2737bc1644088703d988e3883247
+* author:	newlucky0415 (https://sketchfab.com/newlucky0415)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "GLAC_Female_T_Shirt" (https://sketchfab.com/3d-models/glac-female-t-shirt-c54f2737bc1644088703d988e3883247) by newlucky0415 (https://sketchfab.com/newlucky0415) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

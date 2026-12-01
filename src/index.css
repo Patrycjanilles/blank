@@ -3,3 +3,16 @@
 body {
   margin: 0;
 }
+.header-solid {
+  background-color: rgb(246 244 241 / 0.85);
+  backdrop-filter: blur(4px);
+}
+
+/* Link w menu: po najechaniu lekko blaknie */
+.nav-link {
+  transition: color 0.35s ease-out, opacity 0.35s ease-out;
+}
+
+.nav-link:hover {
+  color: rgb(0 0 0 / 0.35);
+}
